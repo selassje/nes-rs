@@ -842,8 +842,7 @@ impl Ppu {
                 .is_flag_enabled(MaskRegisterFlag::ShowSpritesdInLeftMost8Pixels)
                 || x >= 8)
         {
-            for i in 0..self.render_sprite_count {
-                let sprite = &self.render_sprites[i];
+            for sprite in self.render_sprites.iter().take(self.render_sprite_count) {
                 if sprite.get_y() == 0 {
                     continue;
                 }

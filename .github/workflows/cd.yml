@@ -9,7 +9,7 @@ on:
 env:
   CARGO_TERM_COLOR: always
   EMSDK_VER: 6.0.4
-  RUST_VER: 1.97.1
+  RUST_VER: 1.101.0
 
 jobs:
   build_and_deploy:
