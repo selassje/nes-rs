@@ -15,7 +15,6 @@ frontend = [
     "imgui-filedialog",
     "gl",
     "emscripten_main_loop",
-    "instant",
 ]
 
 [lib]
@@ -99,7 +98,6 @@ sdl2 = { version = "0.36", default-features = false, features = ["static-link", 
 
 [target.'cfg(target_os = "emscripten")'.dependencies]
 sdl2 = { version = "0.36", default-features = false, optional = true }
-instant = { version = "0.1", optional = true }
 
 [package.metadata.vcpkg]
 dependencies = ["sdl2"]
