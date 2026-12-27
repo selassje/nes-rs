@@ -8,4 +8,5 @@ rustflags = [
     "-C", "link-arg=-sSTACK_SIZE=4194304",
     "-C", "link-arg=-sINITIAL_HEAP=128mb",
     "-C", "link-arg=-lidbfs.js",
+    "-C", "link-arg=-sDEFAULT_TO_CXX",
 ]
