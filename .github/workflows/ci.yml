@@ -11,7 +11,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-            os: [ubuntu-latest, windows-latest]
+            os: [ubuntu-24.04, windows-latest]
     steps:
     
     - name: Checkout
@@ -22,7 +22,7 @@ jobs:
       run: |
           sudo apt install autoconf autoconf-archive automake libtool
           sudo apt install libltdl-dev
-      if: ${{ matrix.os == 'ubuntu-latest' }}    
+      if: ${{ matrix.os == 'ubuntu-24.04' }}    
     
     - name: Install Rust
       shell: bash
